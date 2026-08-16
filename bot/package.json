@@ -1,0 +1,16 @@
+{
+  "name": "loja-premium-bot",
+  "version": "1.0.0",
+  "description": "Bot do Telegram para criar produtos na loja via API do backend",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "dotenv": "^16.3.1",
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
